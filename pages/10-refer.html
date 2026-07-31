@@ -1,0 +1,97 @@
+<!--META
+{
+  "slug": "refer-a-claim.html",
+  "nav": "refer-a-claim.html",
+  "priority": "0.9",
+  "form": true,
+  "doc": ["RD-10", "Claim referral", "Response within <span class=\"tbc\">00 hours</span>"],
+  "title": "Refer a Claim | Restoration Direct",
+  "description": "Refer a contents or textile restoration claim to Restoration Direct. Send the claim details, damage type and scope of works and we respond with attendance time."
+}
+META-->
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow eyebrow--scorch">Claim referral</p>
+    <h1>Refer a claim.</h1>
+    <p class="lede">Send what you have. A partial referral is better than a delayed one &mdash; on water claims especially, hours matter. We acknowledge within <span class="tbc">00 hours</span> and confirm an attendance time in the same reply.</p>
+    <p>Urgent after hours? Call <a href="tel:TBC"><span class="tbc">04XX XXX XXX</span></a>.</p>
+  </div>
+</section>
+
+<section class="sec-rule" style="padding-top:0">
+  <div class="wrap">
+    <div class="formwrap">
+      <form id="claim-form" novalidate data-redirect="thank-you-claim.html" data-subject="Claim referral — Restoration Direct">
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <fieldset class="fieldset">
+          <legend>Who is referring</legend>
+          <div class="frow">
+            <div class="field"><label for="rname">Your name <span class="req">*</span></label><input id="rname" name="referrer_name" required autocomplete="name"></div>
+            <div class="field"><label for="rcompany">Company <span class="req">*</span></label><input id="rcompany" name="company" required autocomplete="organization"></div>
+          </div>
+          <div class="frow">
+            <div class="field"><label for="rrole">Role <span class="req">*</span></label>
+              <select id="rrole" name="role" required>
+                <option value="">Select</option>
+                <option>Loss adjuster</option>
+                <option>Claims manager</option>
+                <option>Insurer</option>
+                <option>Broker</option>
+                <option>Insurance builder</option>
+                <option>Restoration contractor</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field"><label for="rphone">Phone <span class="req">*</span></label><input id="rphone" name="phone" type="tel" required autocomplete="tel"></div>
+            <div class="field"><label for="remail">Email <span class="req">*</span></label><input id="remail" name="email" type="email" required autocomplete="email"></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend>The claim</legend>
+          <div class="frow">
+            <div class="field"><label for="cref">Claim reference</label><input id="cref" name="claim_reference"><span class="hint">If one has been issued.</span></div>
+            <div class="field"><label for="cinsurer">Insurer</label><input id="cinsurer" name="insurer"></div>
+          </div>
+          <div class="frow">
+            <div class="field"><label for="cdamage">Damage type <span class="req">*</span></label>
+              <select id="cdamage" name="damage_type" required>
+                <option value="">Select</option>
+                <option>Fire and smoke</option>
+                <option>Smoke only</option>
+                <option>Water &mdash; category 1 (clean)</option>
+                <option>Water &mdash; category 2 (grey)</option>
+                <option>Water &mdash; category 3 (black) or flood</option>
+                <option>Mould</option>
+                <option>Other or not yet determined</option>
+              </select>
+            </div>
+            <div class="field"><label for="curgency">Urgency <span class="req">*</span></label>
+              <select id="curgency" name="urgency" required>
+                <option value="">Select</option>
+                <option>Emergency &mdash; contents still wet or exposed</option>
+                <option>Urgent &mdash; attendance needed within 24 hours</option>
+                <option>Standard &mdash; attendance within a few days</option>
+                <option>Assessment or quote only</option>
+              </select>
+            </div>
+          </div>
+          <div class="frow">
+            <div class="field"><label for="caddress">Property address <span class="req">*</span></label><input id="caddress" name="property_address" required><span class="hint">Street, suburb and postcode.</span></div>
+          </div>
+          <div class="frow">
+            <div class="field"><label for="cdesc">Brief description <span class="req">*</span></label><textarea id="cdesc" name="description" required></textarea><span class="hint">Rooms affected, rough item volume, access constraints, anything already done on site.</span></div>
+          </div>
+          <div class="frow">
+            <div class="field"><label for="cfile">Photos or scope of works</label><input id="cfile" name="attachment" type="file" multiple accept=".pdf,.jpg,.jpeg,.png,.heic,.doc,.docx,.xls,.xlsx"><span class="hint">Up to 10&nbsp;MB in total. PDF, images or documents.</span></div>
+          </div>
+        </fieldset>
+
+        <button class="btn btn--primary btn--lg" type="submit">Send referral</button>
+        <p class="formstatus" id="claim-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+    <p style="margin-top:1.6rem;font-size:15px;color:var(--steel)">Claim details are used only to respond to and manage the referral. See our <a href="privacy.html">privacy and data handling statement</a>.</p>
+  </div>
+</section>

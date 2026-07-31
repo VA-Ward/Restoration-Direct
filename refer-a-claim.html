@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Refer a Claim | Restoration Direct</title>
+<meta name="description" content="Refer a contents or textile restoration claim to Restoration Direct. Send the claim details, damage type and scope of works and we respond with attendance time.">
+<link rel="canonical" href="https://www.restorationdirect.com.au/refer-a-claim.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Refer a Claim | Restoration Direct">
+<meta property="og:description" content="Refer a contents or textile restoration claim to Restoration Direct. Send the claim details, damage type and scope of works and we respond with attendance time.">
+<meta property="og:url" content="https://www.restorationdirect.com.au/refer-a-claim.html">
+<meta property="og:site_name" content="Restoration Direct">
+<meta property="og:locale" content="en_AU">
+<link rel="icon" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+<style>
+/* Restoration Direct — controlled-document design system
+   Palette: ink navy / sage field / scorch / retained teal
+   Type: system grotesque display, monospace utility, tabular numerals throughout */
+
+:root{
+  --ink:#0F1720;
+  --slate:#2C3E4C;
+  --steel:#5C6E7A;
+  --rule:#CBD5D0;
+  --rule-soft:#E2E8E4;
+  --field:#F1F4F1;
+  --paper:#FFFFFF;
+  --scorch:#A63A16;
+  --scorch-dk:#7C2A0F;
+  --retained:#1E6B58;
+  --retained-lt:#DDEBE5;
+  --amber:#FFE7A8;
+  --display:-apple-system,BlinkMacSystemFont,"Segoe UI Variable Display","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --body:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"SF Mono","Cascadia Mono","Segoe UI Mono",Consolas,"Roboto Mono",monospace;
+  --wrap:1120px;
+  --gutter:clamp(20px,5vw,48px);
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font:400 17px/1.65 var(--body);
+  font-variant-numeric:tabular-nums;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--scorch-dk);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--scorch)}
+:focus-visible{outline:3px solid var(--scorch);outline-offset:2px}
+h1,h2,h3,h4{font-family:var(--display);font-weight:700;letter-spacing:-.021em;line-height:1.12;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(2rem,1.35rem + 2.5vw,3.35rem);letter-spacing:-.03em}
+h2{font-size:clamp(1.5rem,1.2rem + 1.2vw,2.15rem)}
+h3{font-size:1.16rem;letter-spacing:-.012em}
+h4{font-size:1rem}
+p{margin:0 0 1.1em;max-width:68ch}
+ul,ol{max-width:68ch;padding-left:1.15em}
+li{margin-bottom:.45em}
+strong{font-weight:650}
+hr{border:0;border-top:1px solid var(--rule-soft);margin:2.5rem 0}
+
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gutter)}
+.narrow{max-width:760px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:8px;top:8px;z-index:99;background:var(--ink);color:#fff;padding:10px 14px}
+
+/* ---- utility label type ---- */
+.eyebrow{font:600 11px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--steel);margin:0 0 .9rem}
+.eyebrow--scorch{color:var(--scorch)}
+.docstrip{font:500 11px/1.5 var(--mono);letter-spacing:.11em;text-transform:uppercase;color:var(--steel);
+  border-bottom:1px solid var(--rule-soft);background:var(--field)}
+.docstrip .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.6rem;padding-top:9px;padding-bottom:9px}
+.docstrip span::before{content:"· ";color:var(--rule)}
+.docstrip span:first-child::before{content:none}
+
+/* ---- header ---- */
+.topbar{background:var(--ink);color:#DCE4E8;font:500 13px/1 var(--mono);letter-spacing:.04em}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.topbar a{color:#fff;text-decoration:none}
+.topbar a:hover{text-decoration:underline}
+.topbar .dot{color:var(--scorch)}
+
+.masthead{border-bottom:1px solid var(--rule)}
+.masthead .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding-top:18px;padding-bottom:18px}
+.brand{display:flex;flex-direction:column;gap:3px;text-decoration:none;color:var(--ink)}
+.brand b{font-family:var(--display);font-weight:800;font-size:1.36rem;letter-spacing:-.03em;line-height:1}
+.brand small{font:500 10.5px/1.3 var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--steel)}
+.mast-actions{display:flex;align-items:center;gap:14px}
+
+nav.primary{border-bottom:1px solid var(--rule);background:var(--paper);position:relative}
+nav.primary ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;max-width:none}
+nav.primary li{margin:0}
+nav.primary a{display:block;padding:13px 0;margin-right:22px;font:600 13.5px/1 var(--body);letter-spacing:.005em;
+  color:var(--slate);text-decoration:none;border-bottom:3px solid transparent}
+nav.primary a:hover{color:var(--ink);border-bottom-color:var(--rule)}
+nav.primary a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--scorch)}
+.navtoggle{display:none}
+
+/* ---- buttons ---- */
+.btn{display:inline-flex;align-items:center;gap:.55rem;font:650 14px/1 var(--body);letter-spacing:.005em;
+  padding:13px 20px;border-radius:2px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .15s,color .15s}
+.btn--primary{background:var(--scorch);color:#fff}
+.btn--primary:hover{background:var(--scorch-dk);color:#fff}
+.btn--ghost{border-color:var(--rule);color:var(--ink);background:transparent}
+.btn--ghost:hover{border-color:var(--slate);color:var(--ink);background:var(--field)}
+.btn--onink{border-color:rgba(255,255,255,.4);color:#fff}
+.btn--onink:hover{background:rgba(255,255,255,.1);color:#fff}
+.btn--lg{padding:16px 26px;font-size:15px}
+.btnrow{display:flex;flex-wrap:wrap;gap:12px;margin:1.6rem 0 0}
+
+/* ---- sections ---- */
+section{padding:clamp(48px,6vw,86px) 0}
+section.tight{padding:clamp(34px,4vw,54px) 0}
+.sec-field{background:var(--field)}
+.sec-ink{background:var(--ink);color:#E6ECEF}
+.sec-ink h2,.sec-ink h3{color:#fff}
+.sec-ink p{color:#C3CED5}
+.sec-ink .eyebrow{color:#8FA3AE}
+.sec-ink a{color:#fff}
+.sec-rule{border-top:1px solid var(--rule-soft)}
+.lede{font-size:clamp(1.06rem,1rem + .35vw,1.28rem);line-height:1.55;color:var(--slate);max-width:60ch}
+.sec-ink .lede{color:#BDC9D1}
+.sechead{max-width:64ch;margin-bottom:2.2rem}
+
+/* ---- hero ---- */
+.hero{padding:clamp(40px,5vw,68px) 0 clamp(44px,5vw,72px)}
+.hero h1{max-width:19ch}
+.hero .lede{margin-top:1.2rem}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(28px,4vw,56px);align-items:start}
+
+/* ---- the ratio instrument (signature) ---- */
+.ratio{border:1px solid var(--rule);background:var(--paper);padding:22px 22px 18px}
+.ratio__head{font:600 10.5px/1.4 var(--mono);letter-spacing:.15em;text-transform:uppercase;color:var(--steel);
+  display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--rule-soft);padding-bottom:10px;margin-bottom:18px}
+.ratio__row{margin-bottom:16px}
+.ratio__label{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;
+  font:600 11px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--slate);margin-bottom:6px}
+.ratio__label b{font-family:var(--display);font-size:15px;letter-spacing:0;font-weight:700;color:var(--ink)}
+.ratio__track{height:22px;background:var(--field);border:1px solid var(--rule-soft);position:relative;overflow:hidden}
+.ratio__fill{position:absolute;inset:0 auto 0 0;width:var(--pct,100%);background:var(--scorch)}
+.ratio__fill--full{background:repeating-linear-gradient(135deg,#DDE3E6 0 6px,#EDF1F2 6px 12px)}
+.ratio__ticks{display:flex;margin-top:5px;font:500 9.5px/1 var(--mono);letter-spacing:.08em;color:var(--steel)}
+.ratio__ticks span{flex:1;border-left:1px solid var(--rule);padding:4px 0 0 4px}
+.ratio__ticks span:first-child{border-left:0;padding-left:0}
+.ratio__out{border-top:1px solid var(--rule-soft);margin-top:16px;padding-top:14px;display:flex;align-items:baseline;gap:.7rem;flex-wrap:wrap}
+.ratio__out strong{font-family:var(--display);font-size:1.9rem;font-weight:800;letter-spacing:-.03em;color:var(--retained);line-height:1}
+.ratio__out span{font:500 12px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--steel);max-width:22ch}
+.ratio--mini .ratio__head{margin-bottom:12px}
+.ratio--mini{padding:16px 16px 12px}
+
+@media (prefers-reduced-motion:no-preference){
+  .ratio__fill{animation:draw .9s cubic-bezier(.2,.7,.25,1) both}
+  @keyframes draw{from{width:0}to{width:var(--pct,100%)}}
+}
+
+/* ---- metric strip ---- */
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1px;background:var(--rule-soft);border:1px solid var(--rule-soft)}
+.metric{background:var(--paper);padding:22px 20px}
+.sec-ink .metrics{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.14)}
+.sec-ink .metric{background:var(--ink)}
+.metric b{display:block;font-family:var(--display);font-size:clamp(1.6rem,1.35rem + .8vw,2.1rem);font-weight:800;letter-spacing:-.035em;line-height:1.05;margin-bottom:7px}
+.sec-ink .metric b{color:#fff}
+.metric span{font:500 11px/1.45 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--steel)}
+.sec-ink .metric span{color:#93A6B1}
+
+/* ---- cards & grids ---- */
+.grid{display:grid;gap:1px;background:var(--rule-soft);border:1px solid var(--rule-soft)}
+.grid--2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.grid--3{grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:var(--paper);padding:26px 24px}
+.card h3{margin-bottom:.45em}
+.card p{font-size:15.5px;color:var(--slate);margin-bottom:.9em}
+.card p:last-child{margin-bottom:0}
+.card .more{font:650 13px/1 var(--body);text-decoration:none;color:var(--scorch-dk);border-bottom:1px solid currentColor;padding-bottom:2px}
+.card .more:hover{color:var(--scorch)}
+.sec-field .card{background:var(--paper)}
+
+/* ---- process list (real sequence, so numbered) ---- */
+.steps{list-style:none;padding:0;margin:0;max-width:none;display:grid;gap:1px;background:var(--rule-soft);border:1px solid var(--rule-soft)}
+.steps li{background:var(--paper);padding:22px 24px;margin:0;display:grid;grid-template-columns:56px 1fr;gap:0 20px;align-items:start}
+.steps .n{font:600 11px/1.5 var(--mono);letter-spacing:.1em;color:var(--scorch);padding-top:3px}
+.steps h3{margin-bottom:.3em}
+.steps p{margin:0;font-size:15.5px;color:var(--slate)}
+.sec-field .steps li{background:var(--paper)}
+
+/* ---- data tables ---- */
+.table-scroll{overflow-x:auto;border:1px solid var(--rule-soft)}
+table{border-collapse:collapse;width:100%;font-size:15px;background:var(--paper)}
+caption{text-align:left;font:600 11px/1.4 var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--steel);padding:14px 16px;border-bottom:1px solid var(--rule-soft)}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--rule-soft);vertical-align:top}
+thead th{font:600 11px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--steel);background:var(--field);white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+
+/* ---- callouts ---- */
+.note{border-left:3px solid var(--scorch);background:var(--field);padding:18px 22px;margin:1.8rem 0}
+.note p:last-child{margin-bottom:0}
+.note--retained{border-left-color:var(--retained);background:var(--retained-lt)}
+
+.checklist{list-style:none;padding:0;max-width:68ch}
+.checklist li{padding-left:1.7em;position:relative;margin-bottom:.6em}
+.checklist li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;background:var(--retained)}
+.crosslist li::before{background:var(--scorch);clip-path:polygon(20% 0,0 20%,30% 50%,0 80%,20% 100%,50% 70%,80% 100%,100% 80%,70% 50%,100% 20%,80% 0,50% 30%)}
+
+/* ---- case studies ---- */
+.case{border:1px solid var(--rule);background:var(--paper);margin-bottom:26px}
+.case__head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 1.4rem;padding:14px 22px;
+  background:var(--field);border-bottom:1px solid var(--rule);
+  font:600 11px/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--steel)}
+.case__body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:0}
+.case__text{padding:26px 22px}
+.case__text h3{margin-bottom:.5em}
+.case__panel{border-left:1px solid var(--rule-soft);padding:26px 22px;background:var(--paper)}
+.spec{list-style:none;padding:0;margin:0 0 1.2rem;font-size:14.5px}
+.spec li{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px solid var(--rule-soft);padding:8px 0;margin:0}
+.spec li:last-child{border-bottom:0}
+.spec dt,.spec .k{font:600 10.5px/1.6 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--steel)}
+.spec .v{font-weight:650;text-align:right}
+
+/* ---- images ---- */
+figure{margin:1.8rem 0}
+figure img{border:1px solid var(--rule)}
+figcaption{font:500 11.5px/1.5 var(--mono);letter-spacing:.05em;color:var(--steel);margin-top:8px}
+.imgslot{border:1px dashed var(--rule);background:var(--field);aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;
+  font:600 11px/1.5 var(--mono);letter-spacing:.11em;text-transform:uppercase;color:var(--steel);text-align:center;padding:20px}
+
+/* ---- to-be-confirmed placeholders ---- */
+.tbc{background:var(--amber);border-bottom:1px dotted #8A6D1F;padding:0 3px;font-style:normal;color:#4A3A08}
+.tbc::before{content:"▲ ";font-size:.75em;vertical-align:.12em}
+
+/* ---- forms ---- */
+.formwrap{border:1px solid var(--rule);padding:clamp(22px,3vw,34px);background:var(--paper)}
+.fieldset{border:0;padding:0;margin:0 0 1.8rem}
+.fieldset legend{font:600 11px/1.4 var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--scorch);
+  padding:0 0 12px;border-bottom:1px solid var(--rule-soft);width:100%;margin-bottom:18px}
+.frow{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px 20px;margin-bottom:16px}
+.field{display:flex;flex-direction:column}
+.field label{font:650 12.5px/1.4 var(--body);letter-spacing:.02em;color:var(--slate);margin-bottom:6px}
+.field .req{color:var(--scorch)}
+.field .hint{font:400 12px/1.45 var(--body);color:var(--steel);margin-top:5px}
+input,select,textarea{font:400 16px/1.4 var(--body);color:var(--ink);background:var(--paper);
+  border:1px solid var(--rule);border-radius:2px;padding:11px 12px;width:100%}
+input:focus,select:focus,textarea:focus{border-color:var(--slate);outline:3px solid rgba(166,58,22,.25);outline-offset:0}
+textarea{min-height:120px;resize:vertical}
+input[type=file]{padding:9px;background:var(--field)}
+.consent{display:grid;grid-template-columns:22px 1fr;gap:12px;align-items:start;border:1px solid var(--rule);padding:16px;background:var(--field)}
+.consent input{width:18px;height:18px;margin-top:3px}
+.consent label{font:400 14px/1.5 var(--body);color:var(--slate);margin:0}
+.hp{position:absolute;left:-9999px}
+.formstatus{margin-top:16px;font-size:14.5px;padding:12px 14px;border-left:3px solid var(--rule);background:var(--field);display:none}
+.formstatus.is-error{display:block;border-left-color:var(--scorch);background:#FBEDE8}
+.formstatus.is-busy{display:block}
+
+/* ---- footer ---- */
+footer{background:var(--ink);color:#B7C4CC;font-size:14.5px;padding:clamp(40px,5vw,64px) 0 30px}
+footer h4{color:#fff;font-size:12px;font-family:var(--mono);font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+footer a{color:#DCE4E8;text-decoration:none}
+footer a:hover{color:#fff;text-decoration:underline}
+footer p{max-width:46ch}
+.foot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:34px 40px;padding-bottom:34px;border-bottom:1px solid rgba(255,255,255,.16)}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:8px}
+.legal{padding-top:24px;font:500 12px/1.7 var(--mono);letter-spacing:.05em;color:#7E909B}
+.legal span{display:block}
+
+/* ---- responsive ---- */
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .case__body{grid-template-columns:1fr}
+  .case__panel{border-left:0;border-top:1px solid var(--rule-soft)}
+}
+@media (max-width:760px){
+  body{font-size:16.5px}
+  .masthead .wrap{padding-top:14px;padding-bottom:14px}
+  .mast-actions .btn{padding:11px 15px;font-size:13px}
+  .navtoggle{display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px solid var(--rule);
+    font:650 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--slate);padding:11px 13px;margin:10px 0;border-radius:2px}
+  nav.primary ul{display:none;flex-direction:column;padding-bottom:10px}
+  nav.primary.is-open ul{display:flex}
+  nav.primary a{padding:11px 0;margin-right:0;border-bottom:1px solid var(--rule-soft)}
+  nav.primary a[aria-current="page"]{border-bottom-color:var(--scorch)}
+  .topbar .wrap{font-size:12px}
+  .steps li{grid-template-columns:1fr;gap:6px}
+}
+
+@media print{
+  .topbar,nav.primary,.mast-actions,.btnrow{display:none}
+  body{font-size:11pt}
+  footer{background:#fff;color:#000}
+}
+
+</style>
+<!-- GA4: paste the measurement ID from David's Google Analytics property below, then delete this comment.
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+-->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="wrap">
+  <span>Claim intake <span class="dot">&bull;</span> <a href="tel:TBC"><span class="tbc">03 XXXX XXXX</span></a></span>
+  <span>After hours <span class="dot">&bull;</span> <a href="tel:TBC"><span class="tbc">04XX XXX XXX</span></a></span>
+</div></div>
+<header class="masthead"><div class="wrap">
+  <a class="brand" href="index.html"><b>Restoration&nbsp;Direct</b><small>Insurance textile &amp; contents restoration</small></a>
+  <div class="mast-actions">
+    <a class="btn btn--ghost" href="capability-statement.html">Capability statement</a>
+    <a class="btn btn--primary" href="refer-a-claim.html">Refer a claim</a>
+  </div>
+</div></header>
+<nav class="primary" id="nav" aria-label="Primary"><div class="wrap">
+  <button class="navtoggle" type="button" aria-expanded="false" aria-controls="navlist">Menu</button>
+  <ul id="navlist">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="fire-smoke-damage-restoration.html">Fire &amp; Smoke</a></li>
+    <li><a href="water-flood-damage-restoration.html">Water &amp; Flood</a></li>
+    <li><a href="contents-soft-furnishings-restoration.html">Contents</a></li>
+    <li><a href="pack-out-inventory-storage.html">Pack-Out</a></li>
+    <li><a href="assessment-and-reporting.html">Reporting</a></li>
+    <li><a href="for-insurers-adjusters-builders.html">For Insurers</a></li>
+    <li><a href="capability-and-capacity.html">Capability</a></li>
+    <li><a href="case-studies.html">Case Studies</a></li>
+    <li><a href="resources.html">Resources</a></li>
+  </ul>
+</div></nav>
+
+<div class="docstrip"><div class="wrap"><span>RD-10</span><span>Claim referral</span><span>Response within <span class="tbc">00 hours</span></span></div></div>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow eyebrow--scorch">Claim referral</p>
+    <h1>Refer a claim.</h1>
+    <p class="lede">Send what you have. A partial referral is better than a delayed one &mdash; on water claims especially, hours matter. We acknowledge within <span class="tbc">00 hours</span> and confirm an attendance time in the same reply.</p>
+    <p>Urgent after hours? Call <a href="tel:TBC"><span class="tbc">04XX XXX XXX</span></a>.</p>
+  </div>
+</section>
+
+<section class="sec-rule" style="padding-top:0">
+  <div class="wrap">
+    <div class="formwrap">
+      <form id="claim-form" novalidate data-redirect="thank-you-claim.html" data-subject="Claim referral — Restoration Direct">
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <fieldset class="fieldset">
+          <legend>Who is referring</legend>
+          <div class="frow">
+            <div class="field"><label for="rname">Your name <span class="req">*</span></label><input id="rname" name="referrer_name" required autocomplete="name"></div>
+            <div class="field"><label for="rcompany">Company <span class="req">*</span></label><input id="rcompany" name="company" required autocomplete="organization"></div>
+          </div>
+          <div class="frow">
+            <div class="field"><label for="rrole">Role <span class="req">*</span></label>
+              <select id="rrole" name="role" required>
+                <option value="">Select</option>
+                <option>Loss adjuster</option>
+                <option>Claims manager</option>
+                <option>Insurer</option>
+                <option>Broker</option>
+                <option>Insurance builder</option>
+                <option>Restoration contractor</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="field"><label for="rphone">Phone <span class="req">*</span></label><input id="rphone" name="phone" type="tel" required autocomplete="tel"></div>
+            <div class="field"><label for="remail">Email <span class="req">*</span></label><input id="remail" name="email" type="email" required autocomplete="email"></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="fieldset">
+          <legend>The claim</legend>
+          <div class="frow">
+            <div class="field"><label for="cref">Claim reference</label><input id="cref" name="claim_reference"><span class="hint">If one has been issued.</span></div>
+            <div class="field"><label for="cinsurer">Insurer</label><input id="cinsurer" name="insurer"></div>
+          </div>
+          <div class="frow">
+            <div class="field"><label for="cdamage">Damage type <span class="req">*</span></label>
+              <select id="cdamage" name="damage_type" required>
+                <option value="">Select</option>
+                <option>Fire and smoke</option>
+                <option>Smoke only</option>
+                <option>Water &mdash; category 1 (clean)</option>
+                <option>Water &mdash; category 2 (grey)</option>
+                <option>Water &mdash; category 3 (black) or flood</option>
+                <option>Mould</option>
+                <option>Other or not yet determined</option>
+              </select>
+            </div>
+            <div class="field"><label for="curgency">Urgency <span class="req">*</span></label>
+              <select id="curgency" name="urgency" required>
+                <option value="">Select</option>
+                <option>Emergency &mdash; contents still wet or exposed</option>
+                <option>Urgent &mdash; attendance needed within 24 hours</option>
+                <option>Standard &mdash; attendance within a few days</option>
+                <option>Assessment or quote only</option>
+              </select>
+            </div>
+          </div>
+          <div class="frow">
+            <div class="field"><label for="caddress">Property address <span class="req">*</span></label><input id="caddress" name="property_address" required><span class="hint">Street, suburb and postcode.</span></div>
+          </div>
+          <div class="frow">
+            <div class="field"><label for="cdesc">Brief description <span class="req">*</span></label><textarea id="cdesc" name="description" required></textarea><span class="hint">Rooms affected, rough item volume, access constraints, anything already done on site.</span></div>
+          </div>
+          <div class="frow">
+            <div class="field"><label for="cfile">Photos or scope of works</label><input id="cfile" name="attachment" type="file" multiple accept=".pdf,.jpg,.jpeg,.png,.heic,.doc,.docx,.xls,.xlsx"><span class="hint">Up to 10&nbsp;MB in total. PDF, images or documents.</span></div>
+          </div>
+        </fieldset>
+
+        <button class="btn btn--primary btn--lg" type="submit">Send referral</button>
+        <p class="formstatus" id="claim-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+    <p style="margin-top:1.6rem;font-size:15px;color:var(--steel)">Claim details are used only to respond to and manage the referral. See our <a href="privacy.html">privacy and data handling statement</a>.</p>
+  </div>
+</section>
+
+</main>
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <h4>Restoration Direct</h4>
+      <p>Insurance restoration of textiles, soft furnishings and contents, operating from the Master Dry Cleaners commercial plant in Victoria.</p>
+    </div>
+    <div>
+      <h4>What we restore</h4>
+      <ul>
+        <li><a href="fire-smoke-damage-restoration.html">Fire &amp; smoke damage</a></li>
+        <li><a href="water-flood-damage-restoration.html">Water &amp; flood damage</a></li>
+        <li><a href="contents-soft-furnishings-restoration.html">Contents &amp; soft furnishings</a></li>
+        <li><a href="pack-out-inventory-storage.html">Pack-out, inventory &amp; storage</a></li>
+        <li><a href="assessment-and-reporting.html">Assessment &amp; reporting</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>For claims professionals</h4>
+      <ul>
+        <li><a href="for-insurers-adjusters-builders.html">How to engage us</a></li>
+        <li><a href="capability-and-capacity.html">Capability &amp; capacity</a></li>
+        <li><a href="case-studies.html">Case studies</a></li>
+        <li><a href="resources.html">Guides &amp; reference</a></li>
+        <li><a href="capability-statement.html">Request capability statement</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li>Claims: <a href="tel:TBC"><span class="tbc">03 XXXX XXXX</span></a></li>
+        <li>After hours: <a href="tel:TBC"><span class="tbc">04XX XXX XXX</span></a></li>
+        <li><a href="mailto:TBC"><span class="tbc">claims@domain.com.au</span></a></li>
+        <li><a href="refer-a-claim.html">Refer a claim</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="legal">
+    <span><span class="tbc">Registered entity name Pty Ltd</span> &nbsp;ABN <span class="tbc">00 000 000 000</span>, trading as Restoration Direct</span>
+    <span><span class="tbc">Street address, Suburb VIC 0000</span></span>
+    <span>&copy; 2026 Restoration Direct. <a href="privacy.html">Privacy &amp; data handling</a></span>
+  </div>
+</div></footer>
+
+<script>
+(function(){
+  var n=document.getElementById('nav'),b=n&&n.querySelector('.navtoggle');
+  if(b){b.addEventListener('click',function(){var o=n.classList.toggle('is-open');b.setAttribute('aria-expanded',o);});}
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest?e.target.closest('a'):null;
+    if(!a||typeof window.gtag!=='function')return;
+    if(a.href.indexOf('tel:')===0)window.gtag('event','phone_tap');
+    if(a.href.indexOf('mailto:')===0)window.gtag('event','email_click');
+  });
+})();
+</script>
+<script src="form-handler.js" defer></script>
+</body>
+</html>

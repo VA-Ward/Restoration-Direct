@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /thank-you-claim.html
+Disallow: /thank-you-capability-statement.html
+
+Sitemap: https://www.restorationdirect.com.au/sitemap.xml

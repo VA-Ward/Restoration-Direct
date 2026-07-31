@@ -1,0 +1,67 @@
+<!--META
+{
+  "slug": "capability-statement.html",
+  "nav": "capability-and-capacity.html",
+  "priority": "0.8",
+  "form": true,
+  "doc": ["RD-11", "Capability statement", "PDF, issued on request"],
+  "title": "Request Our Capability Statement | Restoration Direct",
+  "description": "Request the Restoration Direct capability statement: plant, capacity, equipment, certifications, insurance, service levels and reporting formats in one PDF."
+}
+META-->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow eyebrow--scorch">Supplier assessment</p>
+      <h1>Request our capability statement.</h1>
+      <p class="lede">One document covering plant and equipment, processing and storage capacity, certifications and memberships, insurance and compliance, service levels, reporting formats and case outcomes. Written for a panel review, not a marketing folder.</p>
+      <ul class="checklist">
+        <li>Plant, equipment and volume capability with figures</li>
+        <li>Certifications, memberships and insurance position</li>
+        <li>Service levels and turnaround by claim size</li>
+        <li>Reporting formats and a specimen report</li>
+        <li>Case outcomes with restoration cost against replacement</li>
+      </ul>
+      <p style="font-size:15px;color:var(--steel)">Sent to your email immediately. We do not add you to a mailing list unless you tick the box.</p>
+    </div>
+
+    <div class="formwrap">
+      <form id="cap-form" novalidate data-redirect="thank-you-capability-statement.html" data-subject="Capability statement request — Restoration Direct">
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="frow">
+          <div class="field"><label for="cname">Name <span class="req">*</span></label><input id="cname" name="name" required autocomplete="name"></div>
+        </div>
+        <div class="frow">
+          <div class="field"><label for="ccompany">Company <span class="req">*</span></label><input id="ccompany" name="company" required autocomplete="organization"></div>
+        </div>
+        <div class="frow">
+          <div class="field"><label for="crole">Role <span class="req">*</span></label>
+            <select id="crole" name="role" required>
+              <option value="">Select</option>
+              <option>Loss adjuster</option>
+              <option>Claims manager</option>
+              <option>Insurer</option>
+              <option>Broker</option>
+              <option>Insurance builder</option>
+              <option>Procurement or supplier panel</option>
+              <option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="frow">
+          <div class="field"><label for="cemail">Work email <span class="req">*</span></label><input id="cemail" name="email" type="email" required autocomplete="email"></div>
+        </div>
+        <div class="frow">
+          <div class="field"><label for="cphone">Phone <span class="req">*</span></label><input id="cphone" name="phone" type="tel" required autocomplete="tel"></div>
+        </div>
+        <div class="consent">
+          <input id="cconsent" name="consent" type="checkbox" value="yes">
+          <label for="cconsent">I consent to Restoration Direct contacting me by email about textile and contents restoration services, including occasional updates on capability and case outcomes. I can unsubscribe at any time.</label>
+        </div>
+        <button class="btn btn--primary btn--lg" type="submit" style="margin-top:1.4rem">Send me the capability statement</button>
+        <p class="formstatus" id="cap-status" role="status" aria-live="polite"></p>
+        <p style="font-size:13.5px;color:var(--steel);margin-top:1.2rem;margin-bottom:0">Your details are used to send the capability statement and to respond to your enquiry. See our <a href="privacy.html">privacy and data handling statement</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
